@@ -1,0 +1,10 @@
+node_modules/
+.env
+bin/
+*.log
+authorize.html
+
+# Contém segredos e tokens de usuários
+config.json
+database/users.json
+database/verified.json

@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: auth-members
+    runtime: node
+    plan: free
+    region: virginia
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: TOKEN
+        sync: false
+      - key: CLIENT_SECRET
+        sync: false
+      - key: OWNER
+        sync: false
+      - key: GUILD_ID
+        sync: false
+      - key: CARGO_VERIFICADO
+        sync: false
+      - key: CANAL_LOGS
+        sync: false
+      - key: CANAL_BOAS_VINDAS
+        sync: false
+      - key: INVITE
+        sync: false
+      - key: OAUTH_SCOPES
+        value: identify email guilds.join
+      - key: UPSTASH_REDIS_REST_URL
+        sync: false
+      - key: UPSTASH_REDIS_REST_TOKEN
+        sync: false
