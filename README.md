@@ -143,6 +143,15 @@ Mostra o link de verificação, o `redirect_uri`, o servidor, o cargo, o canal d
 
 ## 7. Deploy no Render (grátis, URL fixa)
 
+> **Deploy atual (já feito):**
+> - URL fixa: <https://auth-members-fbq1.onrender.com>
+> - Link de verificação: <https://auth-members-fbq1.onrender.com/verify>
+> - Repositório: <https://github.com/faxgoat/auth-members>
+> - Banco: Upstash Redis (free) — região `sa-east-1`
+> - Redirect registrado no portal: `https://auth-members-fbq1.onrender.com/callback`
+>
+> Como o serviço foi criado por **Public Git Repository**, o Render **não** faz deploy automático a cada push. Depois de alterar o código, use **Manual Deploy → Deploy latest commit** no painel do serviço.
+
 O Render Free não tem disco persistente: arquivos em `database/*.json` são apagados quando o serviço reinicia ou dorme. Por isso o projeto já suporta o **Upstash Redis Free** (durável) quando estas variáveis existem:
 
 - `UPSTASH_REDIS_REST_URL`
